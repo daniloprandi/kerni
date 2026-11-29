@@ -1,0 +1,20 @@
+
+# Docker Compose configuration for tfox_api
+
+services:
+  # ThreatFox API service
+  tfox-api:
+    # Build the image using the Dockerfile
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    # Container name
+    container_name: tfox-api
+
+    # Map host port 5999 to container port 5999
+    ports:
+      - "5999:5999"
+
+    # Restart the container automatically unless manually stopped
+    restart: unless-stopped
