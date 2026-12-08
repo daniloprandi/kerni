@@ -2,6 +2,16 @@ git pull
 source .venv/bin/activate
 sudo systemctl status kerni.service --no-pager
 sudo journalctl -u kerni.service -f
+
+====
+====
+ # path api docker
+
+ docker compose down && docker compose up -d --build && docker compose ps
+
+ docker compose logs -f
+
+
 ================================================================================
 ================================================================================
 
