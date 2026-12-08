@@ -1,3 +1,7 @@
+git pull
+source .venv/bin/activate
+sudo systemctl status kerni.service --no-pager
+sudo journalctl -u kerni.service -f
 ================================================================================
 ================================================================================
 
